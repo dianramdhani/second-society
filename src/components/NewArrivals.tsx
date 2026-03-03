@@ -28,7 +28,7 @@ const newarrivals: Product[] = [
     id: "8",
     name: "Ball Jeans Premium - 90kg",
     price: "Rp 3.500.000",
-    image: "https://images.unsplash.com/photo-1542272617-08f08630329e?w=400&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=400&fit=crop",
   },
 ]
 

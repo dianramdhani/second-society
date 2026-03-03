@@ -9,7 +9,7 @@ export function AboutUs() {
           <div className="relative">
             <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1489971909789-264f379462f4?w=600&h=700&fit=crop"
+                src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&h=600&fit=crop"
                 alt="Tentang BALL Collection"
                 className="w-full h-auto object-cover"
                 loading="lazy"

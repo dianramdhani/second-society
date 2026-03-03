@@ -36,7 +36,7 @@ export function Hero({ onContactClick }: HeroProps) {
                   e.preventDefault()
                   onContactClick?.()
                 }}
-                className="inline-flex items-center justify-center gap-2 bg-secondary/20 text-secondary-foreground border-2 border-secondary px-8 py-3.5 rounded-lg font-semibold hover:bg-secondary/30 transition-all duration-200 cursor-pointer"
+                className="inline-flex items-center justify-center gap-2 bg-secondary/30 text-secondary-foreground border-2 border-secondary px-8 py-3.5 rounded-lg font-semibold hover:bg-secondary/50 transition-all duration-200 cursor-pointer"
               >
                 <Phone className="w-5 h-5" />
                 Hubungi Admin

@@ -57,7 +57,7 @@ export function ProductCard({ product, adminPhone }: ProductCardProps) {
           href={waLink}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center gap-2 w-full bg-secondary/20 text-secondary-foreground border border-secondary px-4 py-2.5 rounded-lg font-medium hover:bg-secondary/30 transition-all duration-200 cursor-pointer text-sm"
+          className="inline-flex items-center justify-center gap-2 w-full bg-secondary/30 text-secondary-foreground border border-secondary px-4 py-2.5 rounded-lg font-medium hover:bg-secondary/50 transition-all duration-200 cursor-pointer text-sm"
         >
           <Phone className="w-4 h-4" />
           Tanya via WA
